@@ -1,0 +1,27 @@
+# Build results
+bin/
+obj/
+
+# Visual Studio working folder
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# SQLite and dev databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+
+# Logs
+*.log
+
+# Build outputs
+*.dll
+*.exe
+
+# Settings that shouldn't go to GitHub
+appsettings.Development.json
+appsettings.Local.json

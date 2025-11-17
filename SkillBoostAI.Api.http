@@ -1,0 +1,6 @@
+@SkillBoostAI.Api_HostAddress = http://localhost:5105
+
+GET {{SkillBoostAI.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
